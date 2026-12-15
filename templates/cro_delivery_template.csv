@@ -1,0 +1,3 @@
+cro_compound_id,smiles,assay,result,unit,purity,date
+WX-0001,Cc1ccc(cc1)C(=O)Nc1ccc(cc1)S(=O)(=O)N1CCOCC1,BRD4_BD1_TR_FRET,0.085,uM,98.5,2026-12-05
+WX-0002,CCOc1ccc(cc1)C(=O)Nc1ccc(cc1)S(=O)(=O)N1CCOCC1,BRD4_BD1_TR_FRET,>10,uM,97.1,2026-12-05

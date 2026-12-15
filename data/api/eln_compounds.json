@@ -1,0 +1,114 @@
+[
+ {
+  "eln_id": "ELN-2026-0001",
+  "smiles": "Cc1ccc(cc1)C(=O)Nc1ccc(cc1)S(=O)(=O)N1CCOCC1",
+  "chemist": "m.keller",
+  "purity": 99.0,
+  "amount_mg": 69.3,
+  "modified": "2026-11-24T09:00:00Z"
+ },
+ {
+  "eln_id": "ELN-2026-0002",
+  "smiles": "Cc1ccc(cc1)C(=O)Nc1ccc(cc1)S(=O)(=O)N1CCN(C)CC1",
+  "chemist": "a.rossi",
+  "purity": 95.1,
+  "amount_mg": 43.4,
+  "modified": "2026-11-15T09:00:00Z"
+ },
+ {
+  "eln_id": "ELN-2026-0003",
+  "smiles": "COc1ccc(cc1)C(=O)Nc1ccc(cc1)S(=O)(=O)N1CCOCC1",
+  "chemist": "a.rossi",
+  "purity": 97.1,
+  "amount_mg": 71.8,
+  "modified": "2026-11-11T09:00:00Z"
+ },
+ {
+  "eln_id": "ELN-2026-0004",
+  "smiles": "Clc1ccc(cc1)C(=O)Nc1ccc(cc1)S(=O)(=O)N1CCOCC1",
+  "chemist": "p.dubois",
+  "purity": 97.6,
+  "amount_mg": 16.8,
+  "modified": "2026-11-10T09:00:00Z"
+ },
+ {
+  "eln_id": "ELN-2026-0005",
+  "smiles": "Cc1ccc(cc1)C(=O)Nc1ccc(F)cc1S(=O)(=O)N1CCOCC1",
+  "chemist": "a.rossi",
+  "purity": 95.1,
+  "amount_mg": 23.1,
+  "modified": "2026-11-10T09:00:00Z"
+ },
+ {
+  "eln_id": "ELN-2026-0006",
+  "smiles": "Cc1ccc(cc1)C(=O)Nc1ccc(cc1)S(=O)(=O)NC1CCCC1",
+  "chemist": "p.dubois",
+  "purity": 98.9,
+  "amount_mg": 43.9,
+  "modified": "2026-11-19T09:00:00Z"
+ },
+ {
+  "eln_id": "ELN-2026-0007",
+  "smiles": "Cc1ccc(cc1)C(=O)Nc1ccc(cc1)C(=O)N1CCOCC1",
+  "chemist": "m.keller",
+  "purity": 96.4,
+  "amount_mg": 46.3,
+  "modified": "2026-11-12T09:00:00Z"
+ },
+ {
+  "eln_id": "ELN-2026-0008",
+  "smiles": "CC(C)c1ccc(cc1)C(=O)Nc1ccc(cc1)S(=O)(=O)N1CCOCC1",
+  "chemist": "a.rossi",
+  "purity": 97.0,
+  "amount_mg": 7.2,
+  "modified": "2026-11-28T09:00:00Z"
+ },
+ {
+  "eln_id": "ELN-2026-0009",
+  "smiles": "Cc1ccc(cc1)C(=O)Nc1ccc(cc1)S(=O)(=O)N1CCCC1",
+  "chemist": "m.keller",
+  "purity": 96.2,
+  "amount_mg": 76.9,
+  "modified": "2026-11-10T09:00:00Z"
+ },
+ {
+  "eln_id": "ELN-2026-0010",
+  "smiles": "Cc1cc(C)c(cc1)C(=O)Nc1ccc(cc1)S(=O)(=O)N1CCOCC1",
+  "chemist": "m.keller",
+  "purity": 99.7,
+  "amount_mg": 34.8,
+  "modified": "2026-11-12T09:00:00Z"
+ },
+ {
+  "eln_id": "ELN-2026-0011",
+  "smiles": "Fc1ccc(cc1)C(=O)Nc1ccc(cc1)S(=O)(=O)N1CCOCC1",
+  "chemist": "p.dubois",
+  "purity": 95.6,
+  "amount_mg": 11.5,
+  "modified": "2026-11-20T09:00:00Z"
+ },
+ {
+  "eln_id": "ELN-2026-0012",
+  "smiles": "Cc1ccc(cc1)C(=O)Nc1cccc(c1)S(=O)(=O)N1CCOCC1",
+  "chemist": "a.rossi",
+  "purity": 94.8,
+  "amount_mg": 58.0,
+  "modified": "2026-11-10T09:00:00Z"
+ },
+ {
+  "eln_id": "ELN-2026-0013",
+  "smiles": "Cc1ccc(cc1)C(=O)Nc1ccc(cc1)S(=O)(=O)N1CCOCC1.Cl",
+  "chemist": "a.rossi",
+  "purity": 97.0,
+  "amount_mg": 12.0,
+  "modified": "2026-11-29T09:00:00Z"
+ },
+ {
+  "eln_id": "ELN-2026-0014",
+  "smiles": "Cc1ccc(cc1)C(=O)Nc1ccc(",
+  "chemist": "m.keller",
+  "purity": 90.0,
+  "amount_mg": 3.0,
+  "modified": "2026-11-30T09:00:00Z"
+ }
+]

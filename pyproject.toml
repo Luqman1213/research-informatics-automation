@@ -1,0 +1,13 @@
+[project]
+name = "ridgehub"
+version = "0.1.0"
+description = "Research informatics automation: ELN, compound registration, assay and CRO data flows for small-molecule programmes"
+requires-python = ">=3.10"
+dependencies = ["rdkit>=2024.3"]
+
+[project.scripts]
+ridgehub = "ridgehub.__main__:main"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

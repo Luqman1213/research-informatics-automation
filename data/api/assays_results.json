@@ -1,0 +1,205 @@
+[
+ {
+  "eln_id": "ELN-2026-0001",
+  "assay_id": "BRD4_BD1_TR_FRET",
+  "value": 83.2,
+  "unit": "nM",
+  "measured": "2026-12-01"
+ },
+ {
+  "eln_id": "ELN-2026-0001",
+  "assay_id": "BRD2_BD1_TR_FRET",
+  "value": 2863.7,
+  "unit": "nM",
+  "measured": "2026-12-01"
+ },
+ {
+  "eln_id": "ELN-2026-0002",
+  "assay_id": "BRD4_BD1_TR_FRET",
+  "value": 9.0,
+  "unit": "nM",
+  "measured": "2026-12-01"
+ },
+ {
+  "eln_id": "ELN-2026-0002",
+  "assay_id": "BRD2_BD1_TR_FRET",
+  "value": 118.6,
+  "unit": "nM",
+  "measured": "2026-12-01"
+ },
+ {
+  "eln_id": "ELN-2026-0003",
+  "assay_id": "BRD4_BD1_TR_FRET",
+  "value": 203.1,
+  "unit": "nM",
+  "measured": "2026-12-01"
+ },
+ {
+  "eln_id": "ELN-2026-0003",
+  "assay_id": "BRD2_BD1_TR_FRET",
+  "value": 3402.4,
+  "unit": "nM",
+  "measured": "2026-12-01"
+ },
+ {
+  "eln_id": "ELN-2026-0003",
+  "assay_id": "CELL_MV411",
+  "value": 3.093,
+  "unit": "uM",
+  "measured": "2026-12-03"
+ },
+ {
+  "eln_id": "ELN-2026-0004",
+  "assay_id": "BRD4_BD1_TR_FRET",
+  "value": 882.3,
+  "unit": "nM",
+  "measured": "2026-12-01"
+ },
+ {
+  "eln_id": "ELN-2026-0004",
+  "assay_id": "BRD2_BD1_TR_FRET",
+  "value": 3469.1,
+  "unit": "nM",
+  "measured": "2026-12-01"
+ },
+ {
+  "eln_id": "ELN-2026-0005",
+  "assay_id": "BRD4_BD1_TR_FRET",
+  "value": 632.3,
+  "unit": "nM",
+  "measured": "2026-12-01"
+ },
+ {
+  "eln_id": "ELN-2026-0005",
+  "assay_id": "BRD2_BD1_TR_FRET",
+  "value": 8891.6,
+  "unit": "nM",
+  "measured": "2026-12-01"
+ },
+ {
+  "eln_id": "ELN-2026-0006",
+  "assay_id": "BRD4_BD1_TR_FRET",
+  "value": 112.0,
+  "unit": "nM",
+  "measured": "2026-12-01"
+ },
+ {
+  "eln_id": "ELN-2026-0006",
+  "assay_id": "BRD2_BD1_TR_FRET",
+  "value": 3024.5,
+  "unit": "nM",
+  "measured": "2026-12-01"
+ },
+ {
+  "eln_id": "ELN-2026-0006",
+  "assay_id": "CELL_MV411",
+  "value": 1.719,
+  "unit": "uM",
+  "measured": "2026-12-03"
+ },
+ {
+  "eln_id": "ELN-2026-0007",
+  "assay_id": "BRD4_BD1_TR_FRET",
+  "value": 408.4,
+  "unit": "nM",
+  "measured": "2026-12-01"
+ },
+ {
+  "eln_id": "ELN-2026-0007",
+  "assay_id": "BRD2_BD1_TR_FRET",
+  "value": 5569.8,
+  "unit": "nM",
+  "measured": "2026-12-01"
+ },
+ {
+  "eln_id": "ELN-2026-0008",
+  "assay_id": "BRD4_BD1_TR_FRET",
+  "value": 587.5,
+  "unit": "nM",
+  "measured": "2026-12-01"
+ },
+ {
+  "eln_id": "ELN-2026-0008",
+  "assay_id": "BRD2_BD1_TR_FRET",
+  "value": 9937.8,
+  "unit": "nM",
+  "measured": "2026-12-01"
+ },
+ {
+  "eln_id": "ELN-2026-0009",
+  "assay_id": "BRD4_BD1_TR_FRET",
+  "value": 18.9,
+  "unit": "nM",
+  "measured": "2026-12-01"
+ },
+ {
+  "eln_id": "ELN-2026-0009",
+  "assay_id": "BRD2_BD1_TR_FRET",
+  "value": 702.9,
+  "unit": "nM",
+  "measured": "2026-12-01"
+ },
+ {
+  "eln_id": "ELN-2026-0009",
+  "assay_id": "CELL_MV411",
+  "value": 0.083,
+  "unit": "uM",
+  "measured": "2026-12-03"
+ },
+ {
+  "eln_id": "ELN-2026-0010",
+  "assay_id": "BRD4_BD1_TR_FRET",
+  "value": 169.4,
+  "unit": "nM",
+  "measured": "2026-12-01"
+ },
+ {
+  "eln_id": "ELN-2026-0010",
+  "assay_id": "BRD2_BD1_TR_FRET",
+  "value": 1548.6,
+  "unit": "nM",
+  "measured": "2026-12-01"
+ },
+ {
+  "eln_id": "ELN-2026-0011",
+  "assay_id": "BRD4_BD1_TR_FRET",
+  "value": 5.5,
+  "unit": "nM",
+  "measured": "2026-12-01"
+ },
+ {
+  "eln_id": "ELN-2026-0011",
+  "assay_id": "BRD2_BD1_TR_FRET",
+  "value": 95.1,
+  "unit": "nM",
+  "measured": "2026-12-01"
+ },
+ {
+  "eln_id": "ELN-2026-0012",
+  "assay_id": "BRD4_BD1_TR_FRET",
+  "value": 7.3,
+  "unit": "nM",
+  "measured": "2026-12-01"
+ },
+ {
+  "eln_id": "ELN-2026-0012",
+  "assay_id": "BRD2_BD1_TR_FRET",
+  "value": 235.0,
+  "unit": "nM",
+  "measured": "2026-12-01"
+ },
+ {
+  "eln_id": "ELN-2026-0012",
+  "assay_id": "CELL_MV411",
+  "value": 0.057,
+  "unit": "uM",
+  "measured": "2026-12-03"
+ },
+ {
+  "eln_id": "ELN-2026-9999",
+  "assay_id": "BRD4_BD1_TR_FRET",
+  "value": 55,
+  "unit": "nM",
+  "measured": "2026-12-04"
+ }
+]
